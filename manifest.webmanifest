@@ -1,0 +1,12 @@
+{
+  "name": "Zellica Beta 1.0.1",
+  "short_name": "Zellica Beta 1.0.1",
+  "id": "com.example.gamename",
+  "description": "A cell inspired game following a guardian named \"Zellica\" that protects the princess of life while he tries to bring the princess back to the castle to restore the life that was once taken by the Bacteriums. Note: It's still in beta, more phases/stages coming soon.",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
